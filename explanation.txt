@@ -1,0 +1,1 @@
+Streams file, grouping by (claim_id,status_code) and building directed graphs per group. Uses DFS from all nodes to find cycles, canonicalizing to avoid duplicates. Processes with one graph in memory, achieving O(V+E) memory and O(V×(V+E)) time per group. Handles 11M lines in ~31s. Memory-efficient but quadratic worst-case. Future: parallel processing and SCC optimizations.
